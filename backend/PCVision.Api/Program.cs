@@ -2,6 +2,7 @@ using System.Diagnostics;
 using System.Net.NetworkInformation;
 using System.Runtime.InteropServices;
 using System.Management;
+using PCVision.Api;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.WebHost.UseUrls("http://127.0.0.1:5088");
@@ -9,11 +10,16 @@ builder.Services.AddCors(options => options.AddDefaultPolicy(policy =>
     policy.WithOrigins("http://localhost:5173", "http://127.0.0.1:5173")
           .AllowAnyHeader().AllowAnyMethod()));
 
+// Phase 2 · 模块 2A：SSD 性能 + 内存深度采集（后台 1 Hz，独立端点，不改变 /api/metrics）
+builder.Services.AddSingleton<StorageMemoryCollector>();
+builder.Services.AddHostedService(sp => sp.GetRequiredService<StorageMemoryCollector>());
+
 var app = builder.Build();
 app.UseCors();
 
 app.MapGet("/api/health", () => Results.Ok(new { status = "ok", app = "PC Vision", version = "0.1.0" }));
 app.MapGet("/api/metrics", () => Results.Ok(Monitor.Read()));
+app.MapGet("/api/metrics/storage-memory", () => Results.Ok(app.Services.GetRequiredService<StorageMemoryCollector>().GetPayload()));
 
 app.Run();
 

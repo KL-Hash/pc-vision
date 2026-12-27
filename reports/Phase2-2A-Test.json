@@ -1,0 +1,180 @@
+{
+  "testedAt": "2026-12-27T12:30:58.9864744+08:00",
+  "durationSeconds": 120.5,
+  "polls": 119,
+  "httpErrors": 0,
+  "statusErrors": 0,
+  "ageErrors": 0,
+  "intervalShortErrors": 0,
+  "intervalLongWarnings": 0,
+  "invalidValues": 0,
+  "sampleIntervalMs": {
+    "max": 1013.7727,
+    "min": 984.1786
+  },
+  "diskComparison": [
+    {
+      "field": "readBytesPerSec",
+      "apiAvg": 536129.5423912413,
+      "systemAvg": 675423.7570614365,
+      "ratio": 0.7937676707194576,
+      "verdict": "接近"
+    },
+    {
+      "field": "writeBytesPerSec",
+      "apiAvg": 293507.7410598635,
+      "systemAvg": 201205.4911505407,
+      "ratio": 1.4587461772614485,
+      "verdict": "接近"
+    },
+    {
+      "field": "iops",
+      "apiAvg": 67.48616239725722,
+      "systemAvg": 66.10756468251765,
+      "ratio": 1.020853857215287,
+      "verdict": "接近"
+    },
+    {
+      "field": "activeTimePercent",
+      "apiAvg": 9.509146995716641,
+      "systemAvg": 9.48675065656072,
+      "ratio": 1.0023608019190884,
+      "verdict": "接近"
+    },
+    {
+      "field": "avgReadLatencyMs",
+      "apiAvg": 1.5984256163838082,
+      "systemAvg": 2.233455456734825,
+      "ratio": 0.7156738279977201,
+      "verdict": "接近"
+    },
+    {
+      "field": "avgWriteLatencyMs",
+      "apiAvg": 1.5312012270434243,
+      "systemAvg": 1.808484887807241,
+      "ratio": 0.8466762633001491,
+      "verdict": "接近"
+    },
+    {
+      "field": "queueLength",
+      "apiAvg": 0.09509146995716641,
+      "systemAvg": 0.09486014198627231,
+      "ratio": 1.0024386213856562,
+      "verdict": "接近"
+    }
+  ],
+  "backend": {
+    "cpuSingleCorePercent": 0.208,
+    "pid": 14168,
+    "threads": 30,
+    "workingSetEndMB": 83.5,
+    "workingSetStartMB": 80.7
+  },
+  "lastSample": {
+    "status": "ok",
+    "error": null,
+    "sampleNumber": 348,
+    "sampledAt": "2026-12-27T12:30:57.3252214+08:00",
+    "sampleAgeMs": 525,
+    "sampleIntervalMs": 999.2469,
+    "collectMs": 0.27,
+    "storage": {
+      "source": "PDH \\PhysicalDisk(*)\\*",
+      "status": "ok",
+      "disks": [
+        {
+          "diskNumber": 0,
+          "instanceName": "0 C: D: E: F:",
+          "status": "valid",
+          "readBytesPerSec": 53288.15262300143,
+          "writeBytesPerSec": 4099.088663307803,
+          "readIops": 8.006032545523052,
+          "writeIops": 1.0007540681903815,
+          "iops": 9.006786613713434,
+          "activeTimePercent": 2.458766935647467,
+          "avgReadLatencyMs": 2.90225,
+          "avgWriteLatencyMs": 1.3504,
+          "queueLength": 0.02458766935647467
+        }
+      ]
+    },
+    "memory": {
+      "source": "PDH \\Memory\\* + \\Paging File(_Total)\\% Usage",
+      "status": "ok",
+      "counters": [
+        {
+          "counter": "\\Memory\\Committed Bytes",
+          "value": 12201254912,
+          "unit": "bytes",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Memory\\Commit Limit",
+          "value": 16481243136,
+          "unit": "bytes",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Memory\\% Committed Bytes In Use",
+          "value": 74.03115657484885,
+          "unit": "percent",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Memory\\Cache Bytes",
+          "value": 81764352,
+          "unit": "bytes",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Memory\\Standby Cache Normal Priority Bytes",
+          "value": 478154752,
+          "unit": "bytes",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Memory\\Standby Cache Reserve Bytes",
+          "value": 29761536,
+          "unit": "bytes",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Memory\\Standby Cache Core Bytes",
+          "value": 0,
+          "unit": "bytes",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Memory\\Modified Page List Bytes",
+          "value": 21000192,
+          "unit": "bytes",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Memory\\Pages/sec",
+          "value": 29.02186797752106,
+          "unit": "/sec",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Memory\\Page Faults/sec",
+          "value": 14123.642164370853,
+          "unit": "/sec",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Memory\\Available MBytes",
+          "value": 1280,
+          "unit": "MB",
+          "status": "valid"
+        },
+        {
+          "counter": "\\Paging File(_Total)\\% Usage",
+          "value": 43.882853190104164,
+          "unit": "percent",
+          "status": "valid"
+        }
+      ]
+    }
+  }
+}

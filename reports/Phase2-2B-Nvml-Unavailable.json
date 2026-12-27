@@ -1,0 +1,6 @@
+{
+  "dll": "C:\\Windows\\System32\\nvml-does-not-exist.dll",
+  "initMs": 2.0366,
+  "ok": false,
+  "error": "LoadLibrary \u5931\u8D25 win32=126\uFF08\u8DEF\u5F84 C:\\Windows\\System32\\nvml-does-not-exist.dll\uFF09"
+}

@@ -1,0 +1,95 @@
+{
+  "samples": 8,
+  "smiStartupMsPerCall": 1260.7075875,
+  "smiMissingCalls": 0,
+  "rows": [
+    {
+      "metric": "utilization.gpu",
+      "nvmlSamples": 1,
+      "smiSamples": 8,
+      "nvmlAvg": 0,
+      "smiAvg": 0,
+      "nvmlMin": 0,
+      "nvmlMax": 0,
+      "smiMin": 0,
+      "smiMax": 0
+    },
+    {
+      "metric": "memory.used",
+      "nvmlSamples": 8,
+      "smiSamples": 8,
+      "nvmlAvg": 83431424,
+      "smiAvg": 0,
+      "nvmlMin": 83431424,
+      "nvmlMax": 83431424,
+      "smiMin": 0,
+      "smiMax": 0
+    },
+    {
+      "metric": "memory.total",
+      "nvmlSamples": 8,
+      "smiSamples": 8,
+      "nvmlAvg": 2147483648,
+      "smiAvg": 2147483648,
+      "nvmlMin": 2147483648,
+      "nvmlMax": 2147483648,
+      "smiMin": 2147483648,
+      "smiMax": 2147483648
+    },
+    {
+      "metric": "temperature.gpu",
+      "nvmlSamples": 8,
+      "smiSamples": 8,
+      "nvmlAvg": 53.75,
+      "smiAvg": 54,
+      "nvmlMin": 53,
+      "nvmlMax": 55,
+      "smiMin": 53,
+      "smiMax": 55
+    },
+    {
+      "metric": "clocks.current.graphics",
+      "nvmlSamples": 8,
+      "smiSamples": 8,
+      "nvmlAvg": 936,
+      "smiAvg": 936,
+      "nvmlMin": 936,
+      "nvmlMax": 936,
+      "smiMin": 936,
+      "smiMax": 936
+    },
+    {
+      "metric": "clocks.current.memory",
+      "nvmlSamples": 8,
+      "smiSamples": 8,
+      "nvmlAvg": 3003,
+      "smiAvg": 3003,
+      "nvmlMin": 3003,
+      "nvmlMax": 3003,
+      "smiMin": 3003,
+      "smiMax": 3003
+    },
+    {
+      "metric": "power.draw",
+      "nvmlSamples": 0,
+      "smiSamples": 0,
+      "nvmlAvg": null,
+      "smiAvg": null,
+      "nvmlMin": null,
+      "nvmlMax": null,
+      "smiMin": null,
+      "smiMax": null
+    },
+    {
+      "metric": "fan.speed",
+      "nvmlSamples": 0,
+      "smiSamples": 0,
+      "nvmlAvg": null,
+      "smiAvg": null,
+      "nvmlMin": null,
+      "nvmlMax": null,
+      "smiMin": null,
+      "smiMax": null
+    }
+  ]
+}

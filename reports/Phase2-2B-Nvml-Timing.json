@@ -1,0 +1,101 @@
+{
+  "samples": 20,
+  "rows": [
+    {
+      "call": "nvmlDeviceGetUtilizationRates",
+      "avgMs": 0.11801999999999999,
+      "maxMs": 0.1604,
+      "returns": {
+        "SUCCESS": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetMemoryInfo",
+      "avgMs": 0.0033099999999999996,
+      "maxMs": 0.0289,
+      "returns": {
+        "SUCCESS": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetTemperature",
+      "avgMs": 0.0012550000000000005,
+      "maxMs": 0.008,
+      "returns": {
+        "SUCCESS": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetClockInfo(GRAPHICS)",
+      "avgMs": 0.329745,
+      "maxMs": 0.4976,
+      "returns": {
+        "SUCCESS": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetClockInfo(MEM)",
+      "avgMs": 0.29135500000000003,
+      "maxMs": 0.3307,
+      "returns": {
+        "SUCCESS": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetPerformanceState",
+      "avgMs": 0.02183,
+      "maxMs": 0.047,
+      "returns": {
+        "SUCCESS": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetFanSpeed",
+      "avgMs": 0.029609999999999997,
+      "maxMs": 0.0511,
+      "returns": {
+        "NOT_SUPPORTED": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetPowerUsage",
+      "avgMs": 0.00032999999999999984,
+      "maxMs": 0.0027,
+      "returns": {
+        "NOT_SUPPORTED": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetPowerManagementLimit",
+      "avgMs": 0.08062000000000001,
+      "maxMs": 0.1021,
+      "returns": {
+        "NOT_SUPPORTED": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetEnforcedPowerLimit",
+      "avgMs": 0.022909999999999996,
+      "maxMs": 0.0363,
+      "returns": {
+        "SUCCESS": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetEncoderUtilization",
+      "avgMs": 0.12131499999999999,
+      "maxMs": 0.1504,
+      "returns": {
+        "NOT_SUPPORTED": 20
+      }
+    },
+    {
+      "call": "nvmlDeviceGetDecoderUtilization",
+      "avgMs": 0.12394000000000001,
+      "maxMs": 0.175,
+      "returns": {
+        "NOT_SUPPORTED": 20
+      }
+    }
+  ]
+}

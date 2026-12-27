@@ -1,0 +1,174 @@
+{
+  "dll": "C:\\Windows\\system32\\nvml.dll",
+  "initMs": 258.4254,
+  "secondsTarget": 600,
+  "secondsActual": 600.4532076,
+  "iterations": 600,
+  "failedMetricReads": 4198,
+  "queryMs": {
+    "avg": 185.5947673333332,
+    "max": 211.4353,
+    "min": 179.7596
+  },
+  "loopMs": {
+    "avg": 185.5947673333332,
+    "max": 211.4353
+  },
+  "process": {
+    "cpuSingleCorePercent": 0.20557388725322548,
+    "workingSetStartMb": 26.484375,
+    "workingSetEndMb": 45.82421875,
+    "threadsStart": 12,
+    "threadsEnd": 11
+  },
+  "shutdownReturn": "SUCCESS",
+  "metrics": {
+    "utilization.gpu": {
+      "ok": 1,
+      "errors": {
+        "UNKNOWN": 599
+      },
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "utilization.memory": {
+      "ok": 1,
+      "errors": {
+        "UNKNOWN": 599
+      },
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "memory.used": {
+      "ok": 600,
+      "errors": {},
+      "min": 83431424,
+      "avg": 83431424,
+      "max": 83431424
+    },
+    "memory.total": {
+      "ok": 600,
+      "errors": {},
+      "min": 2147483648,
+      "avg": 2147483648,
+      "max": 2147483648
+    },
+    "memory.free": {
+      "ok": 600,
+      "errors": {},
+      "min": 2064052224,
+      "avg": 2064052224,
+      "max": 2064052224
+    },
+    "temperature.gpu": {
+      "ok": 600,
+      "errors": {},
+      "min": 54,
+      "avg": 54,
+      "max": 54
+    },
+    "fan.speed": {
+      "ok": 0,
+      "errors": {
+        "NOT_SUPPORTED": 600
+      },
+      "min": null,
+      "avg": null,
+      "max": null
+    },
+    "power.draw": {
+      "ok": 0,
+      "errors": {
+        "NOT_SUPPORTED": 600
+      },
+      "min": null,
+      "avg": null,
+      "max": null
+    },
+    "power.limit": {
+      "ok": 0,
+      "errors": {
+        "NOT_SUPPORTED": 600
+      },
+      "min": null,
+      "avg": null,
+      "max": null
+    },
+    "enforced.power.limit": {
+      "ok": 600,
+      "errors": {},
+      "min": 5001,
+      "avg": 5001,
+      "max": 5001
+    },
+    "clocks.current.graphics": {
+      "ok": 600,
+      "errors": {},
+      "min": 936,
+      "avg": 936,
+      "max": 936
+    },
+    "clocks.current.sm": {
+      "ok": 600,
+      "errors": {},
+      "min": 936,
+      "avg": 936,
+      "max": 936
+    },
+    "clocks.current.memory": {
+      "ok": 600,
+      "errors": {},
+      "min": 3003,
+      "avg": 3003,
+      "max": 3003
+    },
+    "clocks.current.video": {
+      "ok": 600,
+      "errors": {},
+      "min": 835,
+      "avg": 835,
+      "max": 835
+    },
+    "clocks.max.graphics": {
+      "ok": 600,
+      "errors": {},
+      "min": 1911,
+      "avg": 1911,
+      "max": 1911
+    },
+    "clocks.max.memory": {
+      "ok": 600,
+      "errors": {},
+      "min": 3004,
+      "avg": 3004,
+      "max": 3004
+    },
+    "pstate": {
+      "ok": 600,
+      "errors": {},
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    "encoder.utilization": {
+      "ok": 0,
+      "errors": {
+        "NOT_SUPPORTED": 600
+      },
+      "min": null,
+      "avg": null,
+      "max": null
+    },
+    "decoder.utilization": {
+      "ok": 0,
+      "errors": {
+        "NOT_SUPPORTED": 600
+      },
+      "min": null,
+      "avg": null,
+      "max": null
+    }
+  }
+}

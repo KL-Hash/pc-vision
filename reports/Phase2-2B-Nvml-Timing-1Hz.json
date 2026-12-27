@@ -1,0 +1,106 @@
+{
+  "samples": 5,
+  "gapSeconds": 1,
+  "rows": [
+    {
+      "call": "nvmlDeviceGetUtilizationRates",
+      "avgMs": 0.20900000000000002,
+      "maxMs": 0.2997,
+      "returns": {
+        "UNKNOWN": 4,
+        "SUCCESS": 1
+      }
+    },
+    {
+      "call": "nvmlDeviceGetMemoryInfo",
+      "avgMs": 0.03418,
+      "maxMs": 0.0383,
+      "returns": {
+        "SUCCESS": 5
+      }
+    },
+    {
+      "call": "nvmlDeviceGetTemperature",
+      "avgMs": 0.0193,
+      "maxMs": 0.0282,
+      "returns": {
+        "SUCCESS": 5
+      }
+    },
+    {
+      "call": "nvmlDeviceGetClockInfo(GRAPHICS)",
+      "avgMs": 187.29721999999998,
+      "maxMs": 199.5742,
+      "returns": {
+        "SUCCESS": 5
+      }
+    },
+    {
+      "call": "nvmlDeviceGetClockInfo(MEM)",
+      "avgMs": 165.41666000000004,
+      "maxMs": 189.0363,
+      "returns": {
+        "SUCCESS": 5
+      }
+    },
+    {
+      "call": "nvmlDeviceGetPerformanceState",
+      "avgMs": 0.15109999999999998,
+      "maxMs": 0.1879,
+      "returns": {
+        "SUCCESS": 1,
+        "UNKNOWN": 4
+      }
+    },
+    {
+      "call": "nvmlDeviceGetFanSpeed",
+      "avgMs": 147.97390000000001,
+      "maxMs": 186.3773,
+      "returns": {
+        "NOT_SUPPORTED": 5
+      }
+    },
+    {
+      "call": "nvmlDeviceGetPowerUsage",
+      "avgMs": 0.0095,
+      "maxMs": 0.0144,
+      "returns": {
+        "NOT_SUPPORTED": 5
+      }
+    },
+    {
+      "call": "nvmlDeviceGetPowerManagementLimit",
+      "avgMs": 182.21188,
+      "maxMs": 184.3959,
+      "returns": {
+        "NOT_SUPPORTED": 5
+      }
+    },
+    {
+      "call": "nvmlDeviceGetEnforcedPowerLimit",
+      "avgMs": 198.94708,
+      "maxMs": 263.1381,
+      "returns": {
+        "SUCCESS": 5
+      }
+    },
+    {
+      "call": "nvmlDeviceGetEncoderUtilization",
+      "avgMs": 11.5477,
+      "maxMs": 56.8791,
+      "returns": {
+        "UNKNOWN": 4,
+        "NOT_SUPPORTED": 1
+      }
+    },
+    {
+      "call": "nvmlDeviceGetDecoderUtilization",
+      "avgMs": 0.15741999999999998,
+      "maxMs": 0.2017,
+      "returns": {
+        "UNKNOWN": 4,
+        "NOT_SUPPORTED": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "dxgiOk": true,
+  "dxgiError": null,
+  "adapters": [
+    {
+      "Description": "Intel(R) UHD Graphics 620",
+      "VendorId": 32902,
+      "DeviceId": 16032,
+      "Luid": "luid_0x00000000_0x0001062E",
+      "DedicatedVideoMemory": 134217728,
+      "SharedSystemMemory": 4214089728,
+      "Flags": 0
+    },
+    {
+      "Description": "NVIDIA GeForce MX250",
+      "VendorId": 4318,
+      "DeviceId": 7506,
+      "Luid": "luid_0x00000000_0x000109B2",
+      "DedicatedVideoMemory": 2064052224,
+      "SharedSystemMemory": 4214089728,
+      "Flags": 0
+    },
+    {
+      "Description": "Microsoft Basic Render Driver",
+      "VendorId": 5140,
+      "DeviceId": 140,
+      "Luid": "luid_0x00000000_0x00010964",
+      "DedicatedVideoMemory": 0,
+      "SharedSystemMemory": 4214089728,
+      "Flags": 2
+    }
+  ],
+  "counters": [
+    "\\GPU Engine(*)\\Utilization Percentage",
+    "\\GPU Adapter Memory(*)\\Dedicated Usage",
+    "\\GPU Adapter Memory(*)\\Shared Usage",
+    "\\GPU Adapter Memory(*)\\Total Committed"
+  ],
+  "groups": [
+    {
+      "luid": "luid_0x00000000_0x0001062E",
+      "adapter": "Intel(R) UHD Graphics 620",
+      "attribution": "\u5DF2\u901A\u8FC7 DXGI \u679A\u4E3E\u9A8C\u8BC1",
+      "engineUtilSumPercent": 4.91901141684251,
+      "engineInstances": 168,
+      "engineTypes": [
+        "3D",
+        "GDI Render",
+        "VideoProcessing",
+        "VideoDecode",
+        "Copy",
+        "LegacyOverlay"
+      ],
+      "dedicatedUsageMb": 0,
+      "sharedUsageMb": 615.6875
+    },
+    {
+      "luid": "luid_0x00000000_0x00010964",
+      "adapter": "Microsoft Basic Render Driver",
+      "attribution": "\u5DF2\u901A\u8FC7 DXGI \u679A\u4E3E\u9A8C\u8BC1",
+      "engineUtilSumPercent": 0,
+      "engineInstances": 27,
+      "engineTypes": [
+        "3D"
+      ],
+      "dedicatedUsageMb": 0,
+      "sharedUsageMb": 0.0078125
+    },
+    {
+      "luid": "luid_0x00000000_0x000109B2",
+      "adapter": "NVIDIA GeForce MX250",
+      "attribution": "\u5DF2\u901A\u8FC7 DXGI \u679A\u4E3E\u9A8C\u8BC1",
+      "engineUtilSumPercent": 0,
+      "engineInstances": 8,
+      "engineTypes": [
+        "3D",
+        "Security",
+        "Copy"
+      ],
+      "dedicatedUsageMb": 0,
+      "sharedUsageMb": 0.25
+    }
+  ],
+  "sampledAt": "2026-12-27T13:14:17.892133+08:00"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "idleSeconds": 0,
+    "reads": [
+      "SUCCESS(0.9 ms, gpu=0%)",
+      "SUCCESS(0.2 ms, gpu=0%)",
+      "SUCCESS(0.1 ms, gpu=0%)"
+    ]
+  },
+  {
+    "idleSeconds": 1,
+    "reads": [
+      "UNKNOWN(0.2 ms, gpu=0%)",
+      "UNKNOWN(0.1 ms, gpu=0%)",
+      "UNKNOWN(0.0 ms, gpu=0%)"
+    ]
+  },
+  {
+    "idleSeconds": 2,
+    "reads": [
+      "SUCCESS(0.3 ms, gpu=0%)",
+      "SUCCESS(0.1 ms, gpu=0%)",
+      "SUCCESS(0.1 ms, gpu=0%)"
+    ]
+  },
+  {
+    "idleSeconds": 5,
+    "reads": [
+      "UNKNOWN(0.2 ms, gpu=0%)",
+      "UNKNOWN(0.1 ms, gpu=0%)",
+      "UNKNOWN(0.1 ms, gpu=0%)"
+    ]
+  },
+  {
+    "idleSeconds": 10,
+    "reads": [
+      "UNKNOWN(0.2 ms, gpu=0%)",
+      "UNKNOWN(0.1 ms, gpu=0%)",
+      "UNKNOWN(0.0 ms, gpu=0%)"
+    ]
+  }
+]

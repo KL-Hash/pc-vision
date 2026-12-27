@@ -1,0 +1,148 @@
+{
+  "label": "admin",
+  "isAdmin": true,
+  "testedAt": "2026-12-27T13:46:21.7339807+08:00",
+  "psVersion": "7.6.4",
+  "physicalDisks": {
+    "name": "Get-PhysicalDisk",
+    "ok": true,
+    "ms": 1363.1,
+    "value": {
+      "deviceId": "0",
+      "friendlyName": "ZHITAI Ti600 4TB",
+      "mediaType": "SSD",
+      "busType": "NVMe",
+      "sizeGB": 3726.0,
+      "firmware": "ZTA23004",
+      "healthStatus": "Healthy",
+      "operationalStatus": "OK",
+      "serialMasked": "***_0005.",
+      "spindleSpeed": 0
+    },
+    "error": null
+  },
+  "diskToPartition": {
+    "name": "Get-Partition/Get-Disk",
+    "ok": true,
+    "ms": 156.0,
+    "value": {
+      "diskNumber": 0,
+      "friendlyName": "ZHITAI Ti600 4TB",
+      "partitions": [
+        "(无盘符 0.2GB)",
+        "(无盘符 0GB)",
+        "(无盘符 200GB)",
+        "C:",
+        "(无盘符 100GB)",
+        "(无盘符 100GB)",
+        "D:",
+        "E:",
+        "F:",
+        "(无盘符 20GB)"
+      ]
+    },
+    "error": null
+  },
+  "storageReliability": {
+    "name": "Get-StorageReliabilityCounter",
+    "ok": true,
+    "ms": 2589.8,
+    "value": {
+      "deviceId": "0",
+      "temperatureC": 51,
+      "temperatureMaxC": 90,
+      "wearPercent": 0,
+      "powerOnHours": null,
+      "readErrorsTotal": null,
+      "readErrorsCorrected": null,
+      "readErrorsUncorrected": null,
+      "writeErrorsTotal": null,
+      "writeErrorsCorrected": null,
+      "writeErrorsUncorrected": null,
+      "startStopCycleCount": null,
+      "loadUnloadCycleCount": null,
+      "manufacturer": null
+    },
+    "error": null
+  },
+  "failurePredict": {
+    "name": "MSStorageDriver_FailurePredictStatus",
+    "ok": false,
+    "ms": 30.3,
+    "value": null,
+    "error": "不支持 "
+  },
+  "nvmeSmart": {
+    "name": "MSFT_PhysicalDisk(storage WMI)",
+    "ok": true,
+    "ms": 33.9,
+    "value": {
+      "DeviceId": "0",
+      "HealthStatus": "Healthy",
+      "OperationalStatus": "OK",
+      "PhysicalLocation": "PCI Slot 8 : Bus 2 : Device 0 : Function 0 : Adapter 0",
+      "CannotPoolReason": "Insufficient Capacity"
+    },
+    "error": null
+  },
+  "atapiSmart": {
+    "name": "MSStorageDriver_ATAPISmartData",
+    "ok": false,
+    "ms": 14.0,
+    "value": null,
+    "error": "不支持 "
+  },
+  "acpiThermalZones": {
+    "ok": true,
+    "samples": [
+      [
+        {
+          "instance": "ACPI\\ThermalZone\\TZ00_0",
+          "tempC": 26.9,
+          "criticalC": null,
+          "passiveC": null,
+          "activeC": 71.1
+        }
+      ],
+      [
+        {
+          "instance": "ACPI\\ThermalZone\\TZ00_0",
+          "tempC": 26.9,
+          "criticalC": null,
+          "passiveC": null,
+          "activeC": 71.1
+        }
+      ],
+      [
+        {
+          "instance": "ACPI\\ThermalZone\\TZ00_0",
+          "tempC": 26.9,
+          "criticalC": null,
+          "passiveC": null,
+          "activeC": 71.1
+        }
+      ]
+    ],
+    "error": null,
+    "note": "3 次采样间隔 2 秒；若三次完全相同则疑似静态值"
+  },
+  "win32TemperatureProbe": {
+    "name": "Win32_TemperatureProbe",
+    "ok": true,
+    "ms": 19.6,
+    "value": {
+      "Name": "数字传感器",
+      "Description": "Temperature Probe Description",
+      "Status": "Unknown",
+      "CurrentReading": null
+    },
+    "error": null
+  },
+  "acpiThermalZoneInfo": {
+    "name": "MSAcpi_ThermalZoneInfo",
+    "ok": false,
+    "ms": 17.1,
+    "value": null,
+    "error": "无效类 "
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "label": "user",
+  "isAdmin": false,
+  "testedAt": "2026-12-27T13:45:43.4659297+08:00",
+  "psVersion": "7.6.4",
+  "physicalDisks": {
+    "name": "Get-PhysicalDisk",
+    "ok": true,
+    "ms": 2501.0,
+    "value": {
+      "deviceId": "0",
+      "friendlyName": "ZHITAI Ti600 4TB",
+      "mediaType": "SSD",
+      "busType": "NVMe",
+      "sizeGB": 3726.0,
+      "firmware": "ZTA23004",
+      "healthStatus": "Healthy",
+      "operationalStatus": "OK",
+      "serialMasked": "***_0005.",
+      "spindleSpeed": 0
+    },
+    "error": null
+  },
+  "diskToPartition": {
+    "name": "Get-Partition/Get-Disk",
+    "ok": true,
+    "ms": 166.8,
+    "value": {
+      "diskNumber": 0,
+      "friendlyName": "ZHITAI Ti600 4TB",
+      "partitions": [
+        "(无盘符 0.2GB)",
+        "(无盘符 0GB)",
+        "(无盘符 200GB)",
+        "C:",
+        "(无盘符 100GB)",
+        "(无盘符 100GB)",
+        "D:",
+        "E:",
+        "F:",
+        "(无盘符 20GB)"
+      ]
+    },
+    "error": null
+  },
+  "storageReliability": {
+    "name": "Get-StorageReliabilityCounter",
+    "ok": false,
+    "ms": 99.7,
+    "value": null,
+    "error": "无法从客户端中访问 CIM 资源。"
+  },
+  "failurePredict": {
+    "name": "MSStorageDriver_FailurePredictStatus",
+    "ok": false,
+    "ms": 37.8,
+    "value": null,
+    "error": "不支持 "
+  },
+  "nvmeSmart": {
+    "name": "MSFT_PhysicalDisk(storage WMI)",
+    "ok": true,
+    "ms": 34.6,
+    "value": {
+      "DeviceId": "0",
+      "HealthStatus": "Healthy",
+      "OperationalStatus": "OK",
+      "PhysicalLocation": "PCI Slot 8 : Bus 2 : Device 0 : Function 0 : Adapter 0",
+      "CannotPoolReason": "Insufficient Capacity"
+    },
+    "error": null
+  },
+  "atapiSmart": {
+    "name": "MSStorageDriver_ATAPISmartData",
+    "ok": false,
+    "ms": 21.4,
+    "value": null,
+    "error": "不支持 "
+  },
+  "acpiThermalZones": {
+    "ok": false,
+    "samples": [],
+    "error": "拒绝访问 "
+  },
+  "win32TemperatureProbe": {
+    "name": "Win32_TemperatureProbe",
+    "ok": true,
+    "ms": 52.0,
+    "value": 1,
+    "error": null
+  },
+  "acpiThermalZoneInfo": {
+    "name": "MSAcpi_ThermalZoneInfo",
+    "ok": false,
+    "ms": 21.4,
+    "value": null,
+    "error": "无效类 "
+  }
+}

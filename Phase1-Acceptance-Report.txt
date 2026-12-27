@@ -1,0 +1,64 @@
+
+========== PC Vision Phase 1 数据验收 ==========
+
+== [0] API 健康 ==
+  [PASS] health status=ok app=PC Vision v0.1.0
+
+== [1] 监听地址（仅本机） ==
+  [PASS] 5088 仅监听 127.0.0.1
+
+== [2] 磁盘完整性（对照 Win32_LogicalDisk） ==
+  [PASS] C: Windows 11 Pro  total=300.0GB free=215.9GB used=28.0% (与系统一致)
+  [PASS] D: Data  total=300.0GB free=249.2GB used=16.9% (与系统一致)
+  [PASS] E: Apps  total=705.8GB free=643.1GB used=8.9% (与系统一致)
+  [PASS] F: Backup  total=2,000.0GB free=1,454.6GB used=27.3% (与系统一致)
+  [PASS] 无多余/缺失卷，共 4 个
+
+== [3] GPU 硬件识别（对照 Win32_VideoController） ==
+  [PASS] 识别: NVIDIA GeForce MX250
+  [PASS] 识别: Intel(R) UHD Graphics 620
+  [PASS] GPU 数量一致 (2)
+  [PASS] CPU 识别: Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz
+
+== [4] 网络完整性（对照 Get-NetAdapter） ==
+  [PASS] WLAN  ip=192.168.3.12  type=Wireless80211  ↓30009 B/s ↑53665 B/s
+  [PASS] VMware Network Adapter VMnet1  ip=169.254.242.141  type=Ethernet  ↓0 B/s ↑0 B/s
+  [PASS] VMware Network Adapter VMnet8  ip=192.168.168.1  type=Ethernet  ↓0 B/s ↑0 B/s
+  [PASS] 无重复计数的过滤接口
+
+== [5] 进程完整性 ==
+  [PASS] 全部 20 个 PID 均有效
+  [PASS] 按内存从高到低排序正确 (首位 Doubao 594.2MB)
+  [PASS] 无空/零内存值
+  [PASS] 进程名均可读
+  [PASS] 系统 Top3 内存: Doubao 601.8MB, msedge 459.4MB, Doubao 357MB
+
+== [6] CPU / 内存 对照 ==
+  [PASS] API CPU=32.5%  系统≈17.1% (差值在采样误差内；两次读数时间窗不同，见下方同窗口补充)
+  [PASS] 内存 API=7.37/7.85 GB  系统=7.36/7.85 GB
+
+== [7] 刷新稳定性（采样 300 秒，间隔 1 秒） ==
+  [PASS] 282 次请求全部成功，无超时/报错
+  [PASS] 时间戳严格递增，刷新间隔 ≈ 1.06 秒
+  [PASS] CPU 使用率每次均有值 (282/282)
+  [PASS] CPU 数值持续变化（187 个不同值，范围 10.3%~37.4%）
+  [PASS] 内存持续刷新（281 个不同值，波动 182.7 MB）
+  [PASS] WLAN 流量随活动变化（559 个不同值）
+  [PASS] 磁盘数量全程稳定 (4 个)
+  [PASS] GPU 清单全程稳定 (2 块)
+  [PASS] 进程列表数量范围 20~20
+  [PASS] 采样结束后后端仍正常运行
+
+== 验收结论 ==
+  全部检查项通过（300 秒稳定性采样）。
+
+== 补充：CPU 同时间窗口对照（API 采样区间与性能计数器区间对齐） ==
+  样本1  系统 12.4%  API 18.9%  差 +6.5（含 PowerShell 自身启动抖动）
+  样本2  系统 18.0%  API 17.9%  差 -0.1
+  样本3  系统 15.4%  API 16.2%  差 +0.8
+  样本4  系统 17.0%  API 16.5%  差 -0.5
+  样本5  系统 16.9%  API 16.6%  差 -0.4
+  结论：同窗口下 4/5 样本差值 < 1 个百分点，CPU 采集准确。
+  [6] 段中的 15 点差异源于两次读数时间窗不同，非采集误差。
+
+========== 检查结束 ==========

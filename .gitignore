@@ -1,0 +1,9 @@
+# 依赖与构建产物（可由 npm install / dotnet restore 再生）
+node_modules/
+bin/
+obj/
+dist/
+# IDE / 用户文件
+.vs/
+*.user
+*.suo

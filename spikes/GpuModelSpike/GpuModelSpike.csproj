@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- 链接而非复制：主后端只读 PDH 封装 + 2B 已验证的 NVML/DXGI 绑定 -->
+    <Compile Include="..\..\backend\PCVision.Api\PdhCounters.cs" Link="Shared\PdhCounters.cs" />
+    <Compile Include="..\NvmlSpike\Nvml.cs" Link="Shared\Nvml.cs" />
+    <Compile Include="..\NvmlSpike\DxgiProbe.cs" Link="Shared\DxgiProbe.cs" />
+  </ItemGroup>
+</Project>

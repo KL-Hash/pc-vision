@@ -1,0 +1,281 @@
+{
+  "testedAt": "2026-12-27T13:54:17.1427292+08:00",
+  "passed": 39,
+  "total": 39,
+  "dxgiAdapters": [
+    {
+      "Description": "Intel(R) UHD Graphics 620",
+      "VendorId": 32902,
+      "DeviceId": 16032,
+      "Luid": "luid_0x00000000_0x0001062E",
+      "DedicatedVideoMemory": 134217728,
+      "SharedSystemMemory": 4214089728,
+      "Flags": 0
+    },
+    {
+      "Description": "NVIDIA GeForce MX250",
+      "VendorId": 4318,
+      "DeviceId": 7506,
+      "Luid": "luid_0x00000000_0x000109B2",
+      "DedicatedVideoMemory": 2064052224,
+      "SharedSystemMemory": 4214089728,
+      "Flags": 0
+    },
+    {
+      "Description": "Microsoft Basic Render Driver",
+      "VendorId": 5140,
+      "DeviceId": 140,
+      "Luid": "luid_0x00000000_0x00010964",
+      "DedicatedVideoMemory": 0,
+      "SharedSystemMemory": 4214089728,
+      "Flags": 2
+    }
+  ],
+  "results": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "modelSample": [
+    {
+      "Id": "luid_0x00000000_0x0001062E",
+      "Name": "Intel(R) UHD Graphics 620",
+      "Vendor": "intel",
+      "Kind": "integrated",
+      "IdentitySource": "dxgi",
+      "State": "active",
+      "StateReason": null,
+      "Metrics": {
+        "utilization.engine.windows": {
+          "Status": "valid",
+          "Value": 7.5,
+          "Unit": "%",
+          "Source": "pdh",
+          "SampledAt": "2026-12-27T13:54:17.2654432+08:00",
+          "AgeMs": null,
+          "Note": "Windows GPU \u5F15\u64CE\u8BA1\u6570\u5668\uFF08120 \u5B9E\u4F8B\uFF0C3D/VideoDecode\uFF09\uFF1B\u72EC\u7ACB\u4E8E NVML \u5229\u7528\u7387\uFF0C\u4E0D\u5408\u5E76"
+        },
+        "memory.shared.usage": {
+          "Status": "valid",
+          "Value": 629145600,
+          "Unit": "B",
+          "Source": "pdh",
+          "SampledAt": "2026-12-27T13:54:17.2654432+08:00",
+          "AgeMs": null,
+          "Note": "\u96C6\u663E\u5171\u4EAB\u5185\u5B58\uFF08\u6765\u81EA\u7CFB\u7EDF\u5185\u5B58\uFF09\uFF0C\u4E0D\u662F\u4E13\u7528\u663E\u5B58"
+        },
+        "memory.dedicated.windows": {
+          "Status": "not_supported",
+          "Value": null,
+          "Unit": "B",
+          "Source": "pdh",
+          "SampledAt": null,
+          "AgeMs": null,
+          "Note": "2B \u9A8C\u8BC1\uFF1A\u5F53\u524D\u9A71\u52A8\u4E0B Dedicated Usage \u6052\u4E3A 0\uFF0C\u4E0D\u53EF\u7528"
+        },
+        "utilization.gpu": {
+          "Status": "not_supported",
+          "Value": null,
+          "Unit": "%",
+          "Source": "nvml",
+          "SampledAt": null,
+          "AgeMs": null,
+          "Note": "\u96C6\u663E\u65E0 NVML\uFF1B\u4EE5 utilization.engine.windows \u4E3A\u51C6"
+        },
+        "temperature.gpu": {
+          "Status": "not_supported",
+          "Value": null,
+          "Unit": "\u00B0C",
+          "Source": "",
+          "SampledAt": null,
+          "AgeMs": null,
+          "Note": "\u672C\u673A\u65E0 Intel \u5B98\u65B9\u7EC4\u4EF6\uFF0CWindows \u8BA1\u6570\u5668\u4E0D\u63D0\u4F9B\u6E29\u5EA6"
+        },
+        "memory.dedicated.total": {
+          "Status": "not_supported",
+          "Value": null,
+          "Unit": "B",
+          "Source": "",
+          "SampledAt": null,
+          "AgeMs": null,
+          "Note": "\u96C6\u663E\u65E0\u4E13\u7528\u663E\u5B58\u6982\u5FF5\uFF08DXGI \u62A5\u544A\u7684 128 MB \u4E3A\u9884\u7559\u91CF\uFF0C\u4E0D\u4F5C\u4E3A\u663E\u5B58\u5BB9\u91CF\uFF09"
+        }
+      },
+      "SnapshotAt": "2026-12-27T13:54:17.2654432+08:00"
+    },
+    {
+      "Id": "luid_0x00000000_0x000109B2",
+      "Name": "NVIDIA GeForce MX250",
+      "Vendor": "nvidia",
+      "Kind": "discrete",
+      "IdentitySource": "dxgi\u002Bnvml",
+      "State": "sleeping",
+      "StateReason": "GPU \u7A7A\u95F2\u4F11\u7720\uFF08NVML \u5229\u7528\u7387 UNKNOWN\uFF09\uFF0C\u663E\u5B58/\u6E29\u5EA6\u4ECD\u53EF\u8BFB",
+      "Metrics": {
+        "utilization.gpu": {
+          "Status": "sleeping",
+          "Value": null,
+          "Unit": "%",
+          "Source": "nvml",
+          "SampledAt": "2026-12-27T13:54:17.2654432+08:00",
+          "AgeMs": null,
+          "Note": "\u4F11\u7720\uFF0C\u65E0\u6570\u636E\uFF1B\u4E0D\u5F97\u89C6\u4E3A 0%"
+        },
+        "utilization.memory": {
+          "Status": "sleeping",
+          "Value": null,
+          "Unit": "%",
+          "Source": "nvml",
+          "SampledAt": "2026-12-27T13:54:17.2654432+08:00",
+          "AgeMs": null,
+          "Note": "UNKNOWN"
+        },
+        "memory.dedicated.used": {
+          "Status": "valid",
+          "Value": 200000000,
+          "Unit": "B",
+          "Source": "nvml",
+          "SampledAt": "2026-12-27T13:54:17.2654432+08:00",
+          "AgeMs": 0,
+          "Note": null
+        },
+        "memory.dedicated.total": {
+          "Status": "valid",
+          "Value": 2147483648,
+          "Unit": "B",
+          "Source": "nvml",
+          "SampledAt": "2026-12-27T13:54:17.2654432+08:00",
+          "AgeMs": 0,
+          "Note": null
+        },
+        "memory.dedicated.free": {
+          "Status": "valid",
+          "Value": 1947483648,
+          "Unit": "B",
+          "Source": "nvml",
+          "SampledAt": "2026-12-27T13:54:17.2654432+08:00",
+          "AgeMs": 0,
+          "Note": null
+        },
+        "temperature.gpu": {
+          "Status": "valid",
+          "Value": 54,
+          "Unit": "\u00B0C",
+          "Source": "nvml",
+          "SampledAt": "2026-12-27T13:54:17.2654432+08:00",
+          "AgeMs": 0,
+          "Note": null
+        },
+        "clocks.graphics": {
+          "Status": "valid",
+          "Value": 936,
+          "Unit": "MHz",
+          "Source": "nvml",
+          "SampledAt": "2026-12-27T13:54:17.2035273+08:00",
+          "AgeMs": 61.9159,
+          "Note": "\u6162\u8F66\u9053\uFF08\u4F4E\u9891\uFF09"
+        },
+        "clocks.memory": {
+          "Status": "valid",
+          "Value": 3003,
+          "Unit": "MHz",
+          "Source": "nvml",
+          "SampledAt": "2026-12-27T13:54:17.2035273+08:00",
+          "AgeMs": 61.9159,
+          "Note": null
+        },
+        "pstate": {
+          "Status": "valid",
+          "Value": 0,
+          "Unit": "P-state",
+          "Source": "nvml",
+          "SampledAt": "2026-12-27T13:54:17.2035273+08:00",
+          "AgeMs": 61.9159,
+          "Note": null
+        },
+        "power.draw": {
+          "Status": "not_supported",
+          "Value": null,
+          "Unit": "W",
+          "Source": "nvml",
+          "SampledAt": null,
+          "AgeMs": null,
+          "Note": "2B \u9A8C\u8BC1\uFF1AMX250 \u9A71\u52A8\u8FD4\u56DE NOT_SUPPORTED"
+        },
+        "fan.speed": {
+          "Status": "not_supported",
+          "Value": null,
+          "Unit": "%",
+          "Source": "nvml",
+          "SampledAt": null,
+          "AgeMs": null,
+          "Note": "2B \u9A8C\u8BC1\uFF1ANOT_SUPPORTED"
+        },
+        "utilization.engine.windows": {
+          "Status": "valid",
+          "Value": 0,
+          "Unit": "%",
+          "Source": "pdh",
+          "SampledAt": "2026-12-27T13:54:17.2654432+08:00",
+          "AgeMs": null,
+          "Note": "Windows GPU \u5F15\u64CE\u8BA1\u6570\u5668\uFF088 \u5B9E\u4F8B\uFF0C3D\uFF09\uFF1B\u72EC\u7ACB\u4E8E NVML \u5229\u7528\u7387\uFF0C\u4E0D\u5408\u5E76"
+        },
+        "memory.shared.usage": {
+          "Status": "valid",
+          "Value": 209715.2,
+          "Unit": "B",
+          "Source": "pdh",
+          "SampledAt": "2026-12-27T13:54:17.2654432+08:00",
+          "AgeMs": null,
+          "Note": "\u72EC\u663E\u7684\u5171\u4EAB\u5185\u5B58\u5360\u7528\uFF1B\u4E0D\u5F97\u4E0E NVML \u4E13\u7528\u663E\u5B58\u76F8\u52A0"
+        },
+        "memory.dedicated.windows": {
+          "Status": "not_supported",
+          "Value": null,
+          "Unit": "B",
+          "Source": "pdh",
+          "SampledAt": null,
+          "AgeMs": null,
+          "Note": "2B \u9A8C\u8BC1\uFF1A\u5F53\u524D\u9A71\u52A8\u4E0B Dedicated Usage \u6052\u4E3A 0\uFF0C\u4E0D\u53EF\u7528"
+        }
+      },
+      "SnapshotAt": "2026-12-27T13:54:17.2654432+08:00"
+    }
+  ]
+}
